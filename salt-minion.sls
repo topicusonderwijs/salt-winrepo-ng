@@ -12,11 +12,11 @@
 
 # Starting in Version 3006 salt standardized builds across all OSes on the
 # Relative Environment for Python project (relenv). The url changed as a result
-# Use Renovate to apply automatic version updates. Due to the way Renovate works
-# each major version must be updated separately (otherwise all versions would be
-# updated to the latest version). New major versions e.g. 3008.0 must be added manually.
+# Use Renovate to apply automatic version updates. Each major version has its own
+# list, limited to that major in .github/renovate.json5. New major versions must
+# be added in both files.
 {%- load_yaml as relenv_versions %}
-# renovate: datasource=github-tags depName=salt-3007.x packageName=saltstack/salt
+# renovate: datasource=github-tags depName=salt-3008.x packageName=saltstack/salt
 - '3008.7'
 - '3008.6'
 - '3008.5'
@@ -29,6 +29,12 @@
 - '3008.0rc3'
 - '3008.0rc2'
 - '3008.0rc1'
+# renovate: datasource=github-tags depName=salt-3007.x packageName=saltstack/salt
+- '3007.18'
+- '3007.17'
+- '3007.16'
+- '3007.15'
+- '3007.14'
 - '3007.13'
 - '3007.12'
 - '3007.11'
@@ -42,21 +48,16 @@
 - '3007.3'
 - '3007.2'
 - '3007.1'
-- 3007.0
+- '3007.0'
 # renovate: datasource=github-tags depName=salt-3006.x packageName=saltstack/salt
-- '3008.7'
-- '3008.6'
-- '3008.5'
-- '3008.4'
-- '3008.3'
-- '3008.2'
-- '3008.1'
-- '3008.0'
-- '3008.0rc4'
-- '3008.0rc3'
-- '3008.0rc2'
-- '3008.0rc1'
-- '3007.13'
+- '3006.31'
+- '3006.30'
+- '3006.29'
+- '3006.28'
+- '3006.27'
+- '3006.26'
+- '3006.25'
+- '3006.24'
 - '3006.23'
 - '3006.22'
 - '3006.21'
@@ -72,9 +73,9 @@
 - '3006.11'
 - '3006.10'
 - '3006.9'
-- 3006.8
-- 3006.7
-- 3006.6
+- '3006.8'
+- '3006.7'
+- '3006.6'
 {%- endload %}
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
