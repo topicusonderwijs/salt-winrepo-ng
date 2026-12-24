@@ -32,20 +32,5 @@
         ":semanticCommitType(update)",
       ],
     },
-    {
-      "matchDepNames": ["salt-3006.x"],
-      "extractVersion": "^v(?<version>.+)$",
-      "allowedVersions": "/^3006\\.[0-9]+$/",
-    },
-    {
-      "matchDepNames": ["salt-3007.x"],
-      "extractVersion": "^v(?<version>.+)$",
-      "allowedVersions": "/^3007\\.[0-9]+$/",
-    },
-    {
-      "matchDepNames": ["salt-3008.x"],
-      "extractVersion": "^v(?<version>.+)$",
-      "allowedVersions": "/^3008\\.[0-9]+$/",
-    },
   ]
 }
